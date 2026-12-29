@@ -1,0 +1,59 @@
+<!-- Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 132" width="240" height="132">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131c2e"/>
+      <stop offset="1" stop-color="#090f1b"/>
+    </linearGradient>
+    <radialGradient id="amber" cx="0.16" cy="0.22" r="0.32">
+      <stop offset="0" stop-color="rgba(255,165,52,0.34)"/>
+      <stop offset="1" stop-color="rgba(255,165,52,0)"/>
+    </radialGradient>
+    <radialGradient id="cyan" cx="0.84" cy="0.22" r="0.32">
+      <stop offset="0" stop-color="rgba(56,220,255,0.34)"/>
+      <stop offset="1" stop-color="rgba(56,220,255,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="132" fill="url(#bg)"/>
+  <rect width="240" height="132" fill="url(#amber)"/>
+  <rect width="240" height="132" fill="url(#cyan)"/>
+  <g stroke="rgba(90,140,190,0.14)" stroke-width="1">
+    <path d="M40 0v132M80 0v132M120 0v132M160 0v132M200 0v132"/>
+    <path d="M0 33h240M0 66h240M0 99h240"/>
+  </g>
+  <!-- Top-left and top-right shop circles -->
+  <circle cx="24" cy="24" r="10" fill="none" stroke="#ffaa3b" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <circle cx="44" cy="40" r="10" fill="none" stroke="#ffaa3b" stroke-width="1.8"/>
+  <circle cx="216" cy="24" r="10" fill="none" stroke="#40dcff" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <circle cx="196" cy="40" r="10" fill="none" stroke="#40dcff" stroke-width="1.8"/>
+  <!-- Perimeter breach gates -->
+  <rect x="104" y="2" width="32" height="5" rx="2" fill="#ff5268"/>
+  <rect x="104" y="125" width="32" height="5" rx="2" fill="#ff5268"/>
+  <rect x="2" y="54" width="5" height="24" rx="2" fill="#ff5268"/>
+  <rect x="233" y="54" width="5" height="24" rx="2" fill="#ff5268"/>
+  <!-- 4 Hero Robots in formation -->
+  <g stroke="#0a1220" stroke-width="1.6">
+    <circle cx="96" cy="54" r="14" fill="rgba(12,22,40,0.75)" stroke="#ff5a52" stroke-width="2"/>
+    <rect x="88" y="45" width="16" height="16" rx="4" fill="#d9e4f2"/>
+    <rect x="92" y="48" width="8" height="4" rx="1.5" fill="#ff5a52" stroke="none"/>
+
+    <circle cx="144" cy="54" r="14" fill="rgba(12,22,40,0.75)" stroke="#3ebeff" stroke-width="2"/>
+    <rect x="136" y="45" width="16" height="16" rx="4" fill="#d9e4f2"/>
+    <rect x="140" y="48" width="8" height="4" rx="1.5" fill="#3ebeff" stroke="none"/>
+
+    <circle cx="96" cy="88" r="14" fill="rgba(12,22,40,0.75)" stroke="#ffd046" stroke-width="2"/>
+    <rect x="88" y="79" width="16" height="16" rx="4" fill="#d9e4f2"/>
+    <rect x="92" y="82" width="8" height="4" rx="1.5" fill="#ffd046" stroke="none"/>
+
+    <circle cx="144" cy="88" r="14" fill="rgba(12,22,40,0.75)" stroke="#46e682" stroke-width="2"/>
+    <rect x="136" y="79" width="16" height="16" rx="4" fill="#d9e4f2"/>
+    <rect x="140" y="82" width="8" height="4" rx="1.5" fill="#46e682" stroke="none"/>
+  </g>
+  <!-- Plasma shots firing outward -->
+  <g stroke-linecap="round" stroke-width="2.5">
+    <line x1="80" y1="42" x2="62" y2="28" stroke="#ff5a52"/>
+    <line x1="160" y1="42" x2="178" y2="28" stroke="#3ebeff"/>
+    <line x1="80" y1="98" x2="58" y2="112" stroke="#ffd046"/>
+    <line x1="160" y1="98" x2="182" y2="112" stroke="#46e682"/>
+  </g>
+</svg>
