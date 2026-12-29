@@ -238,7 +238,7 @@ function drawTitleScreen(g: Ctx, v: View, atlas: ArtAtlas): void {
   g.textAlign = 'left';
   g.textBaseline = 'bottom';
   setFont(g, 13, 600);
-  outlined(g, 'Board Tabletop & Web · v1.0.0 · batesai.org', 78, H - 36, '#8ea9ca');
+  outlined(g, 'Board Tabletop & Web · v1.0.1 · batesai.org', 78, H - 36, '#8ea9ca');
   g.restore();
 }
 

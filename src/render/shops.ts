@@ -321,7 +321,7 @@ export function drawWorkshops(g: Ctx, world: World, atlas: ArtAtlas, t: number):
 
     if (world.time < eng.calloutUntil && eng.callout) {
       const cx = corner === 'left' ? 148 : 1920 - 148;
-      const cy = 128;
+      const cy = 192;
       g.save();
       g.textAlign = 'center';
       g.textBaseline = 'middle';

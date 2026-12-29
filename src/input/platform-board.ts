@@ -4,7 +4,7 @@ import { Board, BoardContactPhase } from '@board.fun/web-sdk';
 import type { Platform } from './platform.ts';
 
 const GAME_NAME = 'Robot Survival';
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 
 export function createPlatform(): Platform | null {
   if (!Board.isOnDevice) return null;

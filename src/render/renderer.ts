@@ -79,7 +79,7 @@ export class Renderer {
       this.fx.draw(g);
 
       // Tabletop HUD
-      drawHud(g, world, v.sources, this.fpsEma, v.campaign.settings.showFps);
+      drawHud(g, world, v.sources, this.fpsEma, v.campaign.settings.showFps, v.onBoard);
 
       if (v.screen === 'paused') {
         g.fillStyle = 'rgba(5, 9, 18, 0.72)';

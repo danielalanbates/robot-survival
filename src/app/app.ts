@@ -25,12 +25,12 @@ import { PAUSE_BTN } from '../render/hud.ts';
 import type { Renderer } from '../render/renderer.ts';
 import type { ScreenName, View, Widget } from './view.ts';
 
-const PAD_DWELL = 0.32;
+const PAD_DWELL = 0.18;
 const DROP_IN = 0.75;
 const MENU_DWELL = 0.85;
 
-const inside = (x: number, y: number, r: { x: number; y: number; w: number; h: number }): boolean =>
-  x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h;
+const inside = (x: number, y: number, r: { x: number; y: number; w: number; h: number }, margin = 0): boolean =>
+  x >= r.x - margin && x <= r.x + r.w + margin && y >= r.y - margin && y <= r.y + r.h + margin;
 
 export class App {
   screen: ScreenName = 'title';
@@ -629,6 +629,7 @@ export class App {
       endlessMode: this.endlessMode,
       sources,
       demoBots: this.bots > 0,
+      onBoard: !!this.platform,
       noticeMsg: this.noticeMsg,
     };
 
@@ -762,7 +763,7 @@ export class App {
 
     for (const p of this.input.pieces.values()) {
       if (this.input.claimed(p.id)) continue;
-      const pad = padWidgets.find((w) => inside(p.x, p.y, w));
+      const pad = padWidgets.find((w) => inside(p.x, p.y, w, 28));
       if (!pad || pad.owner === undefined) continue;
       const slot = pad.owner;
       const existing = this.input.seats.get(slot);
