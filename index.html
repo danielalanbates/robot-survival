@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- Copyright (c) 2026 Daniel Bates / Bates LLC. All rights reserved. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="description" content="Four-player cooperative robot arena survival for the Board tabletop console and browser. Defend against incoming waves from all sides and upgrade at corner workshops." />
+    <title>Robot Survival</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 28,9 28,23 16,30 4,23 4,9' fill='%23101b30' stroke='%2338d4ff' stroke-width='2'/%3E%3Crect x='10' y='11' width='12' height='10' rx='3' fill='%23dbe8f8'/%3E%3Crect x='12' y='14' width='8' height='3' rx='1' fill='%2338d4ff'/%3E%3C/svg%3E" />
+    <style>
+      html, body { margin: 0; height: 100%; background: #070b14; overflow: hidden; }
+      body { display: flex; align-items: center; justify-content: center; }
+      canvas { display: block; touch-action: none; user-select: none; -webkit-user-select: none; }
+    </style>
+  </head>
+  <body>
+    <canvas id="game" aria-label="Robot Survival"></canvas>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
