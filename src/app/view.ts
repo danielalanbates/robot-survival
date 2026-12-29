@@ -45,5 +45,6 @@ export interface View {
   endlessMode: boolean;
   sources: Map<number, string>;
   demoBots: boolean;
+  onBoard: boolean;
   noticeMsg: string;
 }

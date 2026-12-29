@@ -46,8 +46,8 @@ export const SHOP_RADIUS = 50;
 export const READY_PAD = { x: W / 2, y: 210, r: 52 } as const;
 
 export const ENGINEER_HOMES = {
-  left: { x: 66, y: 74, corner: 'left' as const, name: 'Wren', title: 'Offense Bay', color: '#ff9e3b' },
-  right: { x: W - 66, y: 74, corner: 'right' as const, name: 'Bolt', title: 'Tech Bay', color: '#38dcff' },
+  left: { x: 76, y: 136, corner: 'left' as const, name: 'Wren', title: 'Offense Bay', color: '#ff9e3b' },
+  right: { x: W - 76, y: 136, corner: 'right' as const, name: 'Bolt', title: 'Tech Bay', color: '#38dcff' },
 } as const;
 
 export const DEFAULT_SHOP_BREAK_SEC = 18;

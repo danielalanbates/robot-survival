@@ -14,6 +14,7 @@ export function drawHud(
   sources: Map<number, string>,
   fps: number,
   showFps: boolean,
+  onBoard = false,
 ): void {
   // 1. Top-Center Wave / Shop Break / Boss Banner (keeps top-left & top-right corners 100% open!)
   const bx = W / 2 - 310;
@@ -81,15 +82,17 @@ export function drawHud(
     outlined(g, `MONSTERS: ${activeCount}   ·   SQUAD RESERVES: ${world.reserves}`, W / 2, by + 54, '#cddcf4');
   }
 
-  // Pause button right next to center HUD
-  chamferPanel(g, PAUSE_BTN.x, PAUSE_BTN.y, PAUSE_BTN.w, PAUSE_BTN.h, 10);
-  g.fillStyle = 'rgba(12, 20, 36, 0.88)';
-  g.fill();
-  g.strokeStyle = '#4f6d96';
-  g.lineWidth = 2;
-  g.stroke();
-  setFont(g, 15, 800);
-  outlined(g, 'PAUSE', PAUSE_BTN.x + PAUSE_BTN.w / 2, PAUSE_BTN.y + PAUSE_BTN.h / 2 + 1, '#e6f0ff');
+  // Pause button right next to center HUD (hidden on Board console where OS provides top-right menu button)
+  if (!onBoard) {
+    chamferPanel(g, PAUSE_BTN.x, PAUSE_BTN.y, PAUSE_BTN.w, PAUSE_BTN.h, 10);
+    g.fillStyle = 'rgba(12, 20, 36, 0.88)';
+    g.fill();
+    g.strokeStyle = '#4f6d96';
+    g.lineWidth = 2;
+    g.stroke();
+    setFont(g, 15, 800);
+    outlined(g, 'PAUSE', PAUSE_BTN.x + PAUSE_BTN.w / 2, PAUSE_BTN.y + PAUSE_BTN.h / 2 + 1, '#e6f0ff');
+  }
 
   if (showFps) {
     g.textAlign = 'left';
